@@ -1,7 +1,7 @@
 org 0x7c00 ; directive to set origin
 bits 16 ; start at 16 bit format 
 
-%define ENDL 0x0D, 0x0A
+%define ENDL 0x0D, 0x0A ; define a custom endline so we dont have to keep repeating the characters when we type
 
 ; because i place puts before main i need to 
 ;jump to main which is the start of our program
@@ -48,11 +48,13 @@ main:
 
     hlt 
 
+; sometimes halt does work as intended so we create 
+; an infinite loop to halt our program
 .halt:
     jmp .halt
 
 
-msg_hello: db "All your code are belong to us.", ENDL, 0
+msg_hello: db "RUNNING MILO", ENDL, 0
 
 times 510-($-$$) db 0
 dw 0xAA55
