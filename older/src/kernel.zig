@@ -1,6 +1,6 @@
 
 
-pub export fn kernel_main() callconv(.c) noreturn {
+pub export fn kernel_main() noreturn {
     const VGA: [*]volatile u16 = @ptrFromInt(0xb8000);
 
     const msg = "HELLO FROM ZIG OS";

@@ -1,16 +1,17 @@
 .{
-
     .name = .milo,
-    .version = "0.0.0",
-    .fingerprint = 0xbb4b580f0b2b2887, 
-    .minimum_zig_version = "0.15.1",
-
+    .version = "0.0.1",
+    .fingerprint = 0xbb4b580fdfa3a456, 
+    .minimum_zig_version = "0.15.2",
     .dependencies = .{
-
     },
+    
     .paths = .{
         "build.zig",
         "build.zig.zon",
-        "src"
+        "src",
+        // For example...
+        //"LICENSE",
+        //"README.md",
     },
 }
