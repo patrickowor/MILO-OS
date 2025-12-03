@@ -1,9 +1,12 @@
 const std = @import("std");
-const milo = @import("milo");
+const fat12 = @import("./tools/fat.zig").main;
 
-pub fn main() !void {
+pub fn main() !u8 {
     // Prints to stderr, ignoring potential errors.
-    std.debug.print("All your {s} are belong to us.\n", .{"codebase"});
-    try milo.bufferedPrint();
+    var args = std.process.args();
+    defer args.deinit();
+
+    _ =  try fat12(&args);
+    return 0;
 }
 
