@@ -172,7 +172,7 @@ disk_read:
     dec di 
     test di, di 
     jnz .retry
-.fail 
+.fail:
     ; after all attempt failed
     jmp floppy_error
 
